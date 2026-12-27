@@ -1,6 +1,6 @@
 # Criador de Slides — Esqueleto para Google Apresentações
 
-Esqueleto reutilizável em Python (`slide_builder.py`) com especificação declarativa em JSON para gerar apresentações padronizadas no **Google Apresentações**, pronto para uso manual via CLI ou em conjunto com agentes de IA (como Antigravity, Claude Code ou Codex).
+Esqueleto reutilizável em Python (`slide_builder.py`) com especificação declarativa em JSON para gerar apresentações padronizadas no **Google Apresentações**, pronto para uso manual via CLI ou em conjunto com agentes de IA (como Antigravity, Codex e afins).
 
 O repositório já traz toda a geometria 16:9, tipografia, listas nativas do Google Slides, paleta de cores por seção, 11 tipos de slide e um arquivo de regras (`AGENTS.md`), **sem nenhuma chave, credencial, ID do Google Drive ou material institucional acoplado**.
 
@@ -143,3 +143,9 @@ Quando as credenciais são injetadas separadamente por chamada de CLI:
 2. Atualize os placeholders no [`AGENTS.md`](AGENTS.md) com o seu nome, disciplina e (se desejar) a pasta do Drive onde os slides devem ser salvos.
 3. Peça ao agente algo como:
    > *"Leia o `README.md` e o `AGENTS.md`, crie o JSON da Aula 01 sobre `<TEMA>` em `decks/` usando `decks/exemplo_aula01.json` como modelo e gere a apresentação no Google Slides com `slide_builder.py`, exportando o PDF para revisão visual."*
+
+---
+
+## 7. Licença
+
+Distribuído sob a licença **MIT + No Capture (MITNC-1.1)**. Consulte [LICENSE](LICENSE) para os termos completos.
