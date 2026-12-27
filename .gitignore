@@ -1,0 +1,19 @@
+# Credenciais, chaves e tokens locais (nunca enviar ao GitHub)
+credentials.json
+client_secret*.json
+token.json
+.env
+.env.*
+
+# Saidas temporarias e PDFs de revisao
+*.pdf
+out_plan/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / Sistema operacional
+.vscode/
+.DS_Store
+Thumbs.db

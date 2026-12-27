@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "deck_title": "01.Introducao_ao_Projeto_de_Software",
+    "course_title": "Engenharia de Software:",
+    "lesson_title": "Fundamentos e Boas Práticas",
+    "instructor": "Docente: Seu Nome",
+    "badge_image": "badge.png",
+    "cover_logo": "cover_logo.png",
+    "the_end_image": "the_end.jpg"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "subtitle_tag": "Aula 01 • Exemplo completo dos 11 tipos de slide",
+      "notes": "Slide de capa inicial. Personalize course_title, lesson_title, instructor e subtitle_tag."
+    },
+    {
+      "type": "summary",
+      "title": "Sumário",
+      "items": [
+        "Visão Geral e Conceitos",
+        "Comparação de Abordagens",
+        "Código e Estrutura Técnica",
+        "Critérios de Qualidade",
+        "Estudo de Caso Prático"
+      ],
+      "notes": "Apresentar os tópicos principais da aula."
+    },
+    {
+      "type": "section_divider",
+      "color": "cyan",
+      "active_index": 0,
+      "topics": [
+        "Visão Geral e Conceitos",
+        "Comparação de Abordagens",
+        "Código e Estrutura Técnica",
+        "Critérios de Qualidade",
+        "Estudo de Caso Prático"
+      ]
+    },
+    {
+      "type": "bullets",
+      "color": "cyan",
+      "title": "Por que Planejar Antes de Codificar?",
+      "bullets": [
+        {
+          "level": 0,
+          "runs": [
+            {
+              "text": "Todo sistema nasce para resolver um "
+            },
+            {
+              "text": "problema concreto",
+              "color": "cyan",
+              "bold": true
+            },
+            {
+              "text": " de pessoas ou organizações."
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "runs": [
+            {
+              "text": "Alinhar expectativas cedo reduz retrabalho e custos de manutenção."
+            }
+          ]
+        },
+        {
+          "level": 0,
+          "runs": [
+            {
+              "text": "Separar "
+            },
+            {
+              "text": "o que o sistema faz",
+              "color": "green_dark",
+              "bold": true
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "como ele se comporta",
+              "color": "gold_dark",
+              "bold": true
+            },
+            {
+              "text": " facilita decisões arquiteturais."
+            }
+          ]
+        }
+      ],
+      "footer_tip": "Dica: substitua este texto por observações curtas de rodapé quando necessário.",
+      "notes": "Exemplo de slide de tópicos hierárquicos com destaques inline."
+    },
+    {
+      "type": "concept_map",
+      "color": "cyan",
+      "title": "Mapa Conceitual: Pilares do Projeto",
+      "root": {
+        "title": "Projeto de Software",
+        "subtitle": "Equilíbrio entre valor entregue ao usuário e qualidade técnica"
+      },
+      "branches": [
+        {
+          "title": "Escopo e Regras",
+          "color": "cyan",
+          "tagline": "O QUE o sistema precisa entregar",
+          "points": [
+            "Histórias de usuário e fluxos principais",
+            "Regras de negócio e exceções",
+            "Critérios objetivos de aceitação"
+          ]
+        },
+        {
+          "title": "Qualidade e Operação",
+          "color": "gold",
+          "tagline": "COMO o sistema se sustenta em produção",
+          "points": [
+            "Desempenho, segurança e acessibilidade",
+            "Testes automatizados e observabilidade",
+            "Facilidade de manutenção e evolução"
+          ]
+        }
+      ],
+      "foundation": {
+        "title": "Base Contínua",
+        "detail": "Documentação viva, versionamento e feedback frequente",
+        "color": "green_dark"
+      },
+      "notes": "Exemplo de mapa conceitual com raiz, dois ramos e base."
+    },
+    {
+      "type": "section_divider",
+      "color": "green",
+      "active_index": 1,
+      "topics": [
+        "Visão Geral e Conceitos",
+        "Comparação de Abordagens",
+        "Código e Estrutura Técnica",
+        "Critérios de Qualidade",
+        "Estudo de Caso Prático"
+      ]
+    },
+    {
+      "type": "comparison_cards",
+      "color": "green",
+      "title": "Desenvolvimento Monolítico vs. Modular",
+      "cards": [
+        {
+          "title": "Estrutura Acoplada",
+          "color": "red",
+          "bullets": [
+            {
+              "level": 0,
+              "text": "Regras de negócio misturadas com interface."
+            },
+            {
+              "level": 0,
+              "text": "Alterações simples geram efeitos colaterais."
+            },
+            {
+              "level": 0,
+              "text": "Dificuldade para escrever testes isolados."
+            }
+          ]
+        },
+        {
+          "title": "Estrutura Modular",
+          "color": "green",
+          "bullets": [
+            {
+              "level": 0,
+              "text": "Responsabilidades bem definidas por camada."
+            },
+            {
+              "level": 0,
+              "text": "Evolução segura com contratos claros."
+            },
+            {
+              "level": 0,
+              "text": "Testes unitários rápidos e confiáveis."
+            }
+          ]
+        }
+      ],
+      "notes": "Exemplo de cartões comparativos lado a lado."
+    },
+    {
+      "type": "section_divider",
+      "color": "blue",
+      "active_index": 2,
+      "topics": [
+        "Visão Geral e Conceitos",
+        "Comparação de Abordagens",
+        "Código e Estrutura Técnica",
+        "Critérios de Qualidade",
+        "Estudo de Caso Prático"
+      ]
+    },
+    {
+      "type": "two_column",
+      "color": "blue",
+      "title": "Regra de Negócio Isolada em Código",
+      "left_ratio": 0.48,
+      "left": {
+        "kind": "bullets",
+        "font_size": 16,
+        "bullets": [
+          {
+            "level": 0,
+            "runs": [
+              {
+                "text": "Funções puras",
+                "color": "blue",
+                "bold": true
+              },
+              {
+                "text": " facilitam validação sem depender de banco ou tela."
+              }
+            ]
+          },
+          {
+            "level": 0,
+            "runs": [
+              {
+                "text": "Entradas inválidas devem falhar de forma explícita e previsível."
+              }
+            ]
+          }
+        ]
+      },
+      "right": {
+        "kind": "code",
+        "font_size": 13,
+        "code": "def calcular_desconto(total: float, cupom: str) -> float:\n    if total < 0:\n        raise ValueError('Total inválido')\n\n    descontos = {'BEMVINDO10': 0.10, 'VIP20': 0.20}\n    taxa = descontos.get(cupom.upper(), 0.0)\n    return round(total * (1 - taxa), 2)"
+      },
+      "notes": "Exemplo de slide em duas colunas combinando bullets e bloco de código."
+    },
+    {
+      "type": "question",
+      "color": "gold",
+      "title": "Para Refletir",
+      "question": "Um código que funciona hoje é automaticamente fácil de manter daqui a seis meses?",
+      "subtext": "Pense em legibilidade, cobertura de testes e clareza dos nomes usados no projeto.",
+      "notes": "Slide reflexivo para abrir discussão com a turma."
+    },
+    {
+      "type": "section_divider",
+      "color": "gold",
+      "active_index": 3,
+      "topics": [
+        "Visão Geral e Conceitos",
+        "Comparação de Abordagens",
+        "Código e Estrutura Técnica",
+        "Critérios de Qualidade",
+        "Estudo de Caso Prático"
+      ]
+    },
+    {
+      "type": "table",
+      "color": "gold",
+      "title": "Atributos de Qualidade em Sistemas",
+      "intro": "Exemplos de métricas práticas para acompanhar durante o desenvolvimento:",
+      "headers": [
+        "Atributo",
+        "Objetivo",
+        "Indicador Prático"
+      ],
+      "col_widths": [
+        1.1,
+        1.5,
+        2.0
+      ],
+      "header_bg": "sumario",
+      "body_font_size": 14,
+      "rows": [
+        [
+          "Desempenho",
+          "Tempo de resposta previsível",
+          "95% das requisições abaixo de 500 ms."
+        ],
+        [
+          "Segurança",
+          "Proteção de dados e acessos",
+          "Senhas com hash forte e HTTPS obrigatório."
+        ],
+        [
+          "Manutenibilidade",
+          "Facilidade de evoluir o código",
+          "Módulos coesos e cobertura de testes ativa."
+        ],
+        [
+          "Confiabilidade",
+          "Tolerância a falhas comuns",
+          "Logs estruturados e backups automatizados."
+        ]
+      ],
+      "notes": "Exemplo de tabela centralizada com larguras proporcionais."
+    },
+    {
+      "type": "section_divider",
+      "color": "orange",
+      "active_index": 4,
+      "topics": [
+        "Visão Geral e Conceitos",
+        "Comparação de Abordagens",
+        "Código e Estrutura Técnica",
+        "Critérios de Qualidade",
+        "Estudo de Caso Prático"
+      ]
+    },
+    {
+      "type": "case_study",
+      "color": "orange",
+      "title": "Estudo de Caso: Agendamento de Laboratórios",
+      "scenario_label": "Cenário Prático:",
+      "narrative": "Uma instituição controla o agendamento de seis laboratórios em uma planilha compartilhada. Com frequência ocorrem reservas duplicadas no mesmo horário e faltam registros de quem solicitou equipamentos extras como projetores e kits de rede.",
+      "prompts": [
+        {
+          "level": 0,
+          "runs": [
+            {
+              "text": "Atividade em grupo: ",
+              "color": "orange",
+              "bold": true
+            },
+            {
+              "text": "liste 3 funcionalidades essenciais e 2 requisitos de qualidade para resolver o problema."
+            }
+          ]
+        },
+        {
+          "level": 0,
+          "runs": [
+            {
+              "text": "Critérios de avaliação: ",
+              "color": "dark_text",
+              "bold": true
+            },
+            {
+              "text": "clareza das regras, prevenção de conflitos de horário e rastreabilidade."
+            }
+          ]
+        }
+      ],
+      "notes": "Exemplo de slide de estudo de caso com narrativa e perguntas orientadoras."
+    },
+    {
+      "type": "the_end",
+      "title": "Encerramento",
+      "fallback_text": "Obrigado pela atenção!",
+      "notes": "Slide final. Se assets/the_end.jpg existir, a imagem será inserida automaticamente."
+    },
+    {
+      "type": "cover",
+      "subtitle_tag": "Fim da Aula 01 • Dúvidas e Próximos Passos",
+      "notes": "Contracapa opcional de fechamento."
+    }
+  ]
+}
